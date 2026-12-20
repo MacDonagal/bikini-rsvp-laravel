@@ -17,7 +17,7 @@
     </div>
 
     <div class="admin-actions">
-      <a class="admin-btn primary" href="/admin/ajouter">➕ Ajouter une réponse</a>
+      <a class="admin-btn primary" href="/admin/ajouter"><span class="btn-icon" aria-hidden="true">+</span> Ajouter une réponse</a>
       <div class="admin-actions-row">
         <a class="admin-btn" href="/admin/export-personnes.csv">📥 CSV personnes</a>
         <a class="admin-btn" href="/admin/export.csv">📥 CSV foyers</a>
@@ -238,7 +238,7 @@
         <label>Mot de passe
           <input type="password" name="password" required minlength="{{ $admin_password_min }}" autocomplete="new-password" placeholder="{{ $admin_password_min }} caractères minimum">
         </label>
-        <button class="admin-btn" type="submit">➕ Ajouter / changer le mot de passe</button>
+        <button class="admin-btn" type="submit"><span class="btn-icon" aria-hidden="true">+</span> Ajouter / changer le mot de passe</button>
       </form>
       @else
       <p class="muted">Pour ajouter quelqu'un ou changer ton mot de passe, demande à l'admin principal.</p>

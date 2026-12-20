@@ -16,7 +16,7 @@ return [
     'name' => env('APP_NAME', 'Bikini RSVP'),
 
     // Version du site (affichée dans le bureau, voir CHANGELOG.md).
-    'version' => '5.0',
+    'version' => '5.1',
 
     /*
     |--------------------------------------------------------------------------
