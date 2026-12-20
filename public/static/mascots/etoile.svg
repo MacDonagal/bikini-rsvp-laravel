@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 270">
+  <!-- Mascotte originale : étoile de mer gourmande avec un ballon « 0 ». -->
+  <path d="M160 92 C152 112 170 128 166 150" fill="none" stroke="#0f3550" stroke-width="3" stroke-linecap="round"/>
+  <ellipse cx="156" cy="52" rx="26" ry="36" fill="none" stroke="#0f3550" stroke-width="30"/>
+  <ellipse cx="156" cy="52" rx="26" ry="36" fill="none" stroke="#3cc8f0" stroke-width="20"/>
+  <path d="M140 30 Q148 20 160 20" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-opacity=".8"/>
+  <g transform="translate(0 16)">
+    <path d="M100 97 L123.5 142.6 L174.2 150.9 L138 187.4 L145.8 238.1 L100 215 L54.2 238.1 L62 187.4 L25.8 150.9 L76.5 142.6 Z" fill="#0f3550" stroke="#0f3550" stroke-width="16" stroke-linejoin="round"/>
+    <path d="M100 97 L123.5 142.6 L174.2 150.9 L138 187.4 L145.8 238.1 L100 215 L54.2 238.1 L62 187.4 L25.8 150.9 L76.5 142.6 Z" fill="#ff8db4" stroke="#ff8db4" stroke-width="6" stroke-linejoin="round"/>
+    <g fill="#ffc2da"><circle cx="100" cy="120" r="4"/><circle cx="150" cy="156" r="4"/><circle cx="56" cy="160" r="3.5"/><circle cx="70" cy="222" r="4"/><circle cx="132" cy="224" r="3.5"/></g>
+    <g stroke="#0f3550" stroke-width="4">
+      <ellipse cx="88" cy="158" rx="10" ry="13" fill="#fff"/><ellipse cx="112" cy="158" rx="10" ry="13" fill="#fff"/>
+    </g>
+    <g fill="#0f3550"><circle cx="90" cy="161" r="5"/><circle cx="110" cy="161" r="5"/></g>
+    <g fill="none" stroke="#0f3550" stroke-width="4" stroke-linecap="round"><path d="M80 140 Q87 136 94 140"/><path d="M106 140 Q113 136 120 140"/></g>
+    <path d="M82 180 Q100 204 118 180 Z" fill="#7a2333" stroke="#0f3550" stroke-width="4" stroke-linejoin="round"/>
+    <!-- Part de pizza tenue dans la main gauche -->
+    <g stroke="#0f3550" stroke-width="3" stroke-linejoin="round" transform="translate(6 132) rotate(-20)">
+      <path d="M0 0 Q14 -6 28 0 L14 30 Z" fill="#ffd45a"/>
+      <path d="M-2 -1 Q14 -9 30 -1 L28 4 Q14 -2 0 4 Z" fill="#d98b2b"/>
+      <circle cx="10" cy="9" r="3" fill="#ef5a4c"/><circle cx="18" cy="15" r="2.6" fill="#ef5a4c"/>
+    </g>
+    <!-- Chapeau de fête -->
+    <g stroke="#0f3550" stroke-width="4" stroke-linejoin="round">
+      <path d="M84 110 L116 110 L100 66 Z" fill="#ffe347"/>
+      <path d="M90 98 L110 98 M94 86 L106 86" stroke="#ef5a4c" stroke-width="5"/>
+      <circle cx="100" cy="63" r="7" fill="#3cc8f0"/>
+    </g>
+  </g>
+</svg>

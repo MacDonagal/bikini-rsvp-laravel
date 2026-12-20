@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Part de pizza -->
+  <g stroke="#0f3550" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M10 16 Q32 8 54 16 L32 58 Z" fill="#ffd45a"/>
+    <path d="M8 15 Q32 4 56 15 L54 21 Q32 13 10 21 Z" fill="#d98b2b"/>
+    <circle cx="25" cy="27" r="4.5" fill="#ef5a4c"/>
+    <circle cx="39" cy="29" r="4" fill="#ef5a4c"/>
+    <circle cx="32" cy="42" r="4" fill="#ef5a4c"/>
+  </g>
+  <g fill="#4cbf5c"><ellipse cx="33" cy="22" rx="3" ry="1.8" transform="rotate(-25 33 22)"/><ellipse cx="27" cy="36" rx="2.6" ry="1.6" transform="rotate(30 27 36)"/></g>
+  <circle cx="44" cy="45" r="3.5" fill="#fff" fill-opacity=".85" stroke="#0f3550" stroke-width="2"/>
+  <circle cx="49" cy="38" r="2.2" fill="#fff" fill-opacity=".85" stroke="#0f3550" stroke-width="1.5"/>
+</svg>

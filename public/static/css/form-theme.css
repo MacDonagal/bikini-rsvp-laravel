@@ -1,0 +1,117 @@
+/* Nautical cartoon stationery. Texture on surfaces; quiet, opaque writing areas. */
+:root {
+  --form-paper: url("../textures/cartoon-paper.webp");
+  --form-ink: #174359;
+  --form-turquoise: #06738a;
+}
+.panel.cartoon-card,
+.admin-login.cartoon-card {
+  background-color: #fff3b8;
+  background-image: linear-gradient(rgba(255, 252, 231, .18), rgba(255, 252, 231, .18)), var(--form-paper);
+  background-size: auto, 540px 540px;
+  background-repeat: repeat;
+  color: var(--form-ink);
+  border: 4px solid var(--form-ink);
+  border-radius: 24px 30px 23px 28px;
+  box-shadow:
+    inset 0 0 0 5px rgba(255, 255, 242, .65),
+    0 8px 0 #07506b,
+    0 18px 28px rgba(0, 32, 57, .2);
+}
+.form-heading h1,
+.admin-login .admin-title { color: var(--form-ink); }
+.form-heading .badge,
+.admin-login > .badge {
+  border-color: var(--form-ink);
+  background-color: #ffe367;
+  background-image: linear-gradient(rgba(255, 211, 54, .5), rgba(255, 211, 54, .5)), var(--form-paper);
+  background-size: auto, 350px 350px;
+  box-shadow: 0 3px 0 var(--form-ink);
+}
+.rsvp-form fieldset {
+  padding-top: 1.1rem;
+  border: 2px solid #4d8390;
+  border-radius: 14px 19px 15px 18px;
+  background-color: #f3fcf7;
+  background-image: linear-gradient(rgba(235, 252, 249, .88), rgba(235, 252, 249, .88)), var(--form-paper);
+  background-size: auto, 540px 540px;
+  box-shadow: 0 4px 0 rgba(31, 83, 99, .16);
+}
+.rsvp-form legend {
+  max-width: 100%;
+  padding: .3rem .8rem;
+  border: 2px solid var(--form-ink);
+  border-radius: 9px 12px 8px 11px;
+  background-color: #fff0a4;
+  background-image: var(--form-paper);
+  background-size: 350px 350px;
+  color: var(--form-ink);
+  font-size: 1rem;
+  line-height: 1.5;
+}
+.rsvp-form label,
+.admin-login-form label { color: var(--form-ink); }
+.rsvp-form .required,
+.rsvp-form .form-hint { color: #3e5860; }
+.rsvp-form input:not([type="radio"]):not([type="checkbox"]):not([type="hidden"]),
+.rsvp-form textarea,
+.admin-login-form input:not([type="hidden"]),
+.admin-filters input,
+.admin-filters select {
+  border: 2px solid #547b89;
+  border-radius: 10px 13px 9px 12px;
+  background: #fffef8;
+  color: #12394e;
+  box-shadow: inset 0 2px 0 rgba(24, 67, 85, .08);
+  min-height: 48px;
+}
+.rsvp-form input::placeholder,
+.rsvp-form textarea::placeholder,
+.admin-filters input::placeholder { color: #5d7077; opacity: 1; }
+.rsvp-form .choice {
+  min-height: 52px;
+  border: 2px solid #8aaeb5;
+  border-radius: 11px 15px 10px 13px;
+  background: #fffef8;
+  box-shadow: 0 3px 0 rgba(21, 62, 78, .1);
+  transition: background-color .15s ease, border-color .15s ease;
+}
+.rsvp-form .choice:hover { border-color: var(--form-turquoise); background: #e5f7f3; }
+.rsvp-form .choice:has(input:checked) {
+  border-color: var(--form-ink);
+  background: #ffe68a;
+  box-shadow: 0 3px 0 var(--form-ink);
+}
+.rsvp-form .choice input { accent-color: #09667b; }
+.rsvp-form input:focus-visible,
+.rsvp-form textarea:focus-visible,
+.admin-login-form input:focus-visible,
+.admin-filters input:focus-visible,
+.admin-filters select:focus-visible {
+  border-color: #005b74;
+  outline: 3px solid #005b74;
+  outline-offset: 3px;
+  box-shadow: none;
+}
+.rsvp-form [aria-invalid="true"] { border-color: #aa2443 !important; }
+.rsvp-form .field-error { color: #9d1837; }
+.rsvp-form .form-note {
+  border: 2px solid #4d8390;
+  border-left: 5px solid var(--form-turquoise);
+  border-radius: 8px 13px 9px 12px;
+  background-color: #e1f6ef;
+  background-image: linear-gradient(rgba(220, 247, 238, .9), rgba(220, 247, 238, .9)), var(--form-paper);
+  background-size: auto, 540px 540px;
+}
+.panel .admin-error,
+.admin-login .admin-error { background: #ffdae1; border-color: #a32d46; color: #702035; }
+.rsvp-form > .cta,
+.admin-login-form > .cta { justify-self: stretch; width: 100%; }
+@media (max-width: 480px) {
+  .panel.cartoon-card,
+  .admin-login.cartoon-card { border-width: 3px; border-radius: 18px 23px 17px 22px; background-size: auto, 380px 380px; }
+  .rsvp-form legend { padding-inline: .55rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .rsvp-form .choice { transition: none; }
+}

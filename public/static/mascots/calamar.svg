@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 160">
+  <!-- Mascotte originale : calamar grognon et sa clarinette. -->
+  <g stroke="#0f3550" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M44 112 C34 128 22 136 14 134 C22 144 38 140 50 124" fill="#8ed6c6"/>
+    <path d="M60 116 C58 134 52 146 44 150 C56 154 66 140 68 120" fill="#8ed6c6"/>
+    <path d="M80 116 C82 134 88 146 96 150 C84 154 74 140 72 120" fill="#8ed6c6"/>
+    <path d="M96 112 C106 128 118 136 126 134 C118 144 102 140 90 124" fill="#8ed6c6"/>
+    <path d="M70 8 C102 8 112 40 108 72 C106 98 94 118 70 118 C46 118 34 98 32 72 C28 40 38 8 70 8Z" fill="#8ed6c6"/>
+  </g>
+  <g fill="#6bbfae"><circle cx="52" cy="30" r="4"/><circle cx="90" cy="26" r="3"/><circle cx="96" cy="58" r="3.5"/><circle cx="44" cy="96" r="3"/></g>
+  <!-- Yeux mi-clos, l'air las -->
+  <g stroke="#0f3550" stroke-width="4">
+    <ellipse cx="56" cy="60" rx="12" ry="13" fill="#fff8d6"/>
+    <ellipse cx="84" cy="60" rx="12" ry="13" fill="#fff8d6"/>
+  </g>
+  <g fill="#c94a5c"><circle cx="57" cy="65" r="4.5"/><circle cx="83" cy="65" r="4.5"/></g>
+  <g fill="#8ed6c6" stroke="#0f3550" stroke-width="4" stroke-linejoin="round">
+    <path d="M43 59 Q56 46 69 59 Z"/><path d="M71 59 Q84 46 97 59 Z"/>
+  </g>
+  <path d="M66 70 Q70 86 74 70" fill="#7cc8b8" stroke="#0f3550" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M56 98 Q70 92 84 98" fill="none" stroke="#0f3550" stroke-width="4" stroke-linecap="round"/>
+  <!-- Clarinette -->
+  <g transform="rotate(-38 104 96)" stroke="#0f3550" stroke-width="3" stroke-linejoin="round">
+    <rect x="98" y="62" width="12" height="62" rx="4" fill="#2b2b3a"/>
+    <path d="M96 124 L112 124 L116 136 L92 136 Z" fill="#2b2b3a"/>
+    <rect x="101" y="56" width="6" height="8" rx="2" fill="#d9dde3"/>
+  </g>
+  <g fill="#d9dde3"><circle cx="112" cy="86" r="2.2"/><circle cx="118" cy="94" r="2.2"/><circle cx="124" cy="102" r="2.2"/></g>
+  <g fill="#0f3550"><circle cx="20" cy="40" r="4"/></g>
+  <path d="M24 40 V20 L34 17" fill="none" stroke="#0f3550" stroke-width="3" stroke-linejoin="round"/>
+</svg>

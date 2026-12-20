@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Chemise blanche, cravate rouge, short marron et ceinture -->
+  <g stroke="#0f3550" stroke-width="3" stroke-linejoin="round">
+    <path d="M10 14 L20 8 H44 L54 14 L50 24 L46 22 V34 H18 V22 L14 24 Z" fill="#fff"/>
+    <path d="M18 34 H46 L48 56 H35 L32 46 L29 56 H16 Z" fill="#a8682a"/>
+    <path d="M24 8 L32 16 L40 8" fill="#fff"/>
+    <path d="M29.5 15 H34.5 L37 30 L32 36 L27 30 Z" fill="#ef5a4c"/>
+  </g>
+  <g fill="#1d1206"><rect x="19" y="37" width="5" height="3.5" rx="1"/><rect x="40" y="37" width="5" height="3.5" rx="1"/></g>
+</svg>

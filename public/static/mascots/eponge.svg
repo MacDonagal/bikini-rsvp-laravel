@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 270">
+  <!-- Mascotte originale : éponge en fête avec un ballon « 3 ». -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M52 112 C48 130 64 150 54 172" stroke="#0f3550" stroke-width="3"/>
+    <path d="M24 24 C40 6 78 10 76 36 C75 52 60 58 50 58 C64 58 82 66 80 86 C78 110 42 114 22 98" stroke="#0f3550" stroke-width="30"/>
+    <path d="M24 24 C40 6 78 10 76 36 C75 52 60 58 50 58 C64 58 82 66 80 86 C78 110 42 114 22 98" stroke="#ef5a4c" stroke-width="20"/>
+    <path d="M30 22 C40 14 56 14 62 20" stroke="#fff" stroke-width="5" stroke-opacity=".8"/>
+  </g>
+  <g stroke="#0f3550" stroke-width="5" stroke-linecap="round" fill="none">
+    <path d="M62 176 L50 170"/><path d="M160 178 L178 160"/>
+    <path d="M92 238 V256"/><path d="M128 238 V256"/>
+  </g>
+  <g stroke="#0f3550" stroke-width="4">
+    <circle cx="50" cy="170" r="7" fill="#ffe347"/><circle cx="178" cy="160" r="7" fill="#ffe347"/>
+    <ellipse cx="88" cy="258" rx="14" ry="7" fill="#3cc8f0"/><ellipse cx="132" cy="258" rx="14" ry="7" fill="#3cc8f0"/>
+  </g>
+  <path d="M62 124 Q112 112 160 124 Q170 180 160 238 Q110 248 62 238 Q52 180 62 124Z" fill="#ffe347" stroke="#0f3550" stroke-width="5" stroke-linejoin="round"/>
+  <g fill="#b9a10f" fill-opacity=".45">
+    <ellipse cx="76" cy="140" rx="7" ry="6"/><ellipse cx="148" cy="138" rx="5" ry="6"/>
+    <ellipse cx="72" cy="214" rx="8" ry="7"/><ellipse cx="150" cy="210" rx="7" ry="9"/>
+    <ellipse cx="112" cy="228" rx="6" ry="4"/><ellipse cx="146" cy="176" rx="4" ry="5"/>
+  </g>
+  <g stroke="#0f3550" stroke-width="4">
+    <circle cx="94" cy="162" r="16" fill="#fff"/><circle cx="130" cy="162" r="16" fill="#fff"/>
+  </g>
+  <g fill="#0f3550"><circle cx="98" cy="164" r="7"/><circle cx="126" cy="164" r="7"/></g>
+  <g fill="#fff"><circle cx="100" cy="161" r="2.5"/><circle cx="128" cy="161" r="2.5"/></g>
+  <g fill="#ff8db4" fill-opacity=".7"><ellipse cx="80" cy="190" rx="8" ry="5"/><ellipse cx="146" cy="190" rx="8" ry="5"/></g>
+  <path d="M90 190 Q112 220 136 190 Z" fill="#7a2333" stroke="#0f3550" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M104 202 Q113 196 122 202 Q114 210 104 202Z" fill="#ff8db4"/>
+  <!-- Chapeau de fête -->
+  <g stroke="#0f3550" stroke-width="4" stroke-linejoin="round">
+    <path d="M108 122 L148 120 L134 72 Z" fill="#b58cff"/>
+    <path d="M116 108 L144 106 M122 92 L140 91" stroke="#ffe347" stroke-width="5"/>
+    <circle cx="134" cy="70" r="7" fill="#ff8db4"/>
+  </g>
+</svg>

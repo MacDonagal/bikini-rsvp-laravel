@@ -1,0 +1,147 @@
+/* Bikini Bottom controls: inked contours, textured color and tactile depth. */
+:root {
+  --button-ink: #123c51;
+  --button-paper: url("../textures/cartoon-paper.webp");
+}
+.cta,
+.admin-btn,
+.music-toggle,
+.chum-secret {
+  --button-depth: #8b580e;
+  --button-fill: #ffdc38;
+  --button-wash: rgba(255, 205, 24, .8);
+  --button-highlight: rgba(255, 255, 237, .85);
+  --button-shadow: inset 0 3px 0 var(--button-highlight), inset 0 -3px 0 rgba(90, 54, 0, .15), 0 6px 0 var(--button-depth), 0 9px 0 var(--button-ink);
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .55rem;
+  position: relative;
+  min-height: 48px;
+  max-width: 100%;
+  padding: .7rem 1.15rem;
+  border: 3px solid var(--button-ink);
+  border-radius: 17px 23px 16px 22px / 18px 17px 22px 16px;
+  background-color: var(--button-fill);
+  background-image: linear-gradient(var(--button-wash), var(--button-wash)), var(--button-paper);
+  background-size: auto, 300px 300px;
+  color: var(--button-ink);
+  box-shadow: var(--button-shadow);
+  font-family: var(--bb-text, "Trebuchet MS", "Arial Rounded MT Bold", system-ui, sans-serif);
+  font-weight: 900;
+  line-height: 1.35;
+  letter-spacing: .015em;
+  text-align: center;
+  text-decoration: none;
+  text-shadow: 0 1px 0 rgba(255, 255, 255, .65);
+  overflow-wrap: anywhere;
+  cursor: pointer;
+  touch-action: manipulation;
+  transform: none;
+  transition: transform .14s ease, box-shadow .14s ease, filter .14s ease;
+}
+/* Reset the earlier hover rule, including on touch devices. */
+.cta:hover, .admin-btn:hover { transform: none; box-shadow: var(--button-shadow); }
+.cta.mega {
+  min-height: 64px;
+  padding: 1rem 1.6rem;
+  font-size: clamp(1rem, 2.5vw, 1.2rem);
+  border-width: 4px;
+  border-radius: 19px 27px 18px 25px / 23px 19px 25px 18px;
+  letter-spacing: .025em;
+}
+.admin-btn {
+  --button-depth: #168093;
+  --button-fill: #b7f1ee;
+  --button-wash: rgba(114, 224, 223, .82);
+  font-size: .9375rem;
+}
+.admin-btn.danger {
+  --button-depth: #bd557f;
+  --button-fill: #ffb4cf;
+  --button-wash: rgba(255, 150, 190, .82);
+}
+.music-toggle {
+  --button-depth: #347eaa;
+  --button-fill: #b9eaff;
+  --button-wash: rgba(133, 218, 255, .84);
+  border-radius: 999px;
+  font-size: .875rem;
+  padding-inline: 1.15rem;
+}
+.music-toggle.is-playing {
+  --button-depth: #4e9239;
+  --button-fill: #c3f89a;
+  --button-wash: rgba(153, 232, 116, .86);
+  background-color: var(--button-fill);
+  background-image: linear-gradient(var(--button-wash), var(--button-wash)), var(--button-paper);
+}
+.chum-secret {
+  --button-depth: #397141;
+  --button-fill: #c3e59a;
+  --button-wash: rgba(164, 210, 119, .84);
+  border-radius: 11px 16px 10px 15px;
+  font-size: .9375rem;
+}
+/* Preserve the alternate Plankton theme with the same button geometry. */
+body.chum-mode .cta {
+  --button-depth: #4b783b;
+  --button-fill: #c5f870;
+  --button-wash: rgba(176, 238, 90, .86);
+  border-color: var(--button-ink);
+  background-color: var(--button-fill);
+  background-image: linear-gradient(var(--button-wash), var(--button-wash)), var(--button-paper);
+  box-shadow: var(--button-shadow);
+}
+@media (hover: hover) and (pointer: fine) {
+  :is(.cta, .admin-btn, .music-toggle, .chum-secret):not(:disabled):hover {
+    transform: translateY(-2px) rotate(-.35deg);
+    filter: brightness(1.035);
+    box-shadow: inset 0 3px 0 var(--button-highlight), inset 0 -3px 0 rgba(90, 54, 0, .15), 0 8px 0 var(--button-depth), 0 11px 0 var(--button-ink);
+  }
+}
+:is(.cta, .admin-btn, .music-toggle, .chum-secret):not(:disabled):active {
+  transform: translateY(5px);
+  filter: brightness(.98);
+  box-shadow: inset 0 2px 0 var(--button-highlight), 0 1px 0 var(--button-depth), 0 3px 0 var(--button-ink);
+}
+:is(.cta, .admin-btn, .music-toggle, .chum-secret):focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 4px;
+  box-shadow: var(--button-shadow), 0 0 0 7px var(--button-ink);
+}
+:is(.cta, .admin-btn, .music-toggle, .chum-secret):disabled {
+  cursor: wait;
+  opacity: 1;
+  filter: saturate(.4);
+  transform: translateY(4px);
+  box-shadow: inset 0 2px 0 var(--button-highlight), 0 2px 0 var(--button-depth), 0 4px 0 var(--button-ink);
+}
+/* Wooden return links keep their material and gain a distinct pressed state. */
+.wood-mini {
+  min-height: 48px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1.4;
+  transition: transform .14s ease;
+}
+.wood-mini:active { transform: translateY(3px); }
+.wood-mini:focus-visible { outline: 3px solid #fff; outline-offset: 4px; }
+.admin-actions { row-gap: 1.2rem; }
+.admin-actions form .admin-btn { width: 100%; }
+.admin-filters { padding-bottom: 1.6rem; }
+.topbar { padding-bottom: 1rem; }
+.rsvp-form > .cta, .admin-login-form > .cta { margin-bottom: .5rem; }
+@media (max-width: 480px) {
+  .cta.mega { padding-inline: 1rem; border-width: 3px; }
+  .music-toggle { padding: .65rem .85rem; }
+  .chum-secret { font-size: .875rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  :is(.cta, .admin-btn, .music-toggle, .chum-secret, .wood-mini) { transition: none; }
+  :is(.cta, .admin-btn, .music-toggle, .chum-secret, .wood-mini):not(:disabled):hover,
+  :is(.cta, .admin-btn, .music-toggle, .chum-secret, .wood-mini):not(:disabled):active,
+  :is(.cta, .admin-btn, .music-toggle, .chum-secret):disabled { transform: none; }
+}

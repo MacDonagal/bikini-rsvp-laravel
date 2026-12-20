@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 170">
+  <!-- Mascotte originale : escargot DJ, coquille en vinyle et casque audio. -->
+  <g stroke="#0f3550" stroke-width="5" stroke-linecap="round" fill="none">
+    <path d="M150 104 L140 44"/><path d="M168 104 L178 46"/>
+  </g>
+  <path d="M30 150 Q20 120 60 118 L160 110 Q196 106 196 140 Q198 160 170 160 L42 162 Q30 162 30 150Z" fill="#9be3b5" stroke="#0f3550" stroke-width="5" stroke-linejoin="round"/>
+  <circle cx="86" cy="96" r="54" fill="#1d1d2b" stroke="#0f3550" stroke-width="5"/>
+  <g fill="none" stroke="#4a4a63" stroke-width="2"><circle cx="86" cy="96" r="44"/><circle cx="86" cy="96" r="36"/><circle cx="86" cy="96" r="28"/></g>
+  <path d="M52 66 A44 44 0 0 1 96 53" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="86" cy="96" r="18" fill="#ef5a4c" stroke="#0f3550" stroke-width="4"/>
+  <circle cx="86" cy="96" r="4" fill="#0f3550"/>
+  <g stroke="#0f3550" stroke-width="4">
+    <circle cx="140" cy="40" r="12" fill="#fff"/><circle cx="178" cy="42" r="12" fill="#fff"/>
+  </g>
+  <g fill="#0f3550"><circle cx="142" cy="42" r="5"/><circle cx="176" cy="44" r="5"/></g>
+  <!-- Casque audio -->
+  <path d="M128 34 Q158 0 190 36" fill="none" stroke="#0f3550" stroke-width="11" stroke-linecap="round"/>
+  <path d="M128 34 Q158 0 190 36" fill="none" stroke="#b58cff" stroke-width="5" stroke-linecap="round"/>
+  <g stroke="#0f3550" stroke-width="4"><rect x="120" y="30" width="12" height="18" rx="5" fill="#b58cff"/><rect x="186" y="32" width="12" height="18" rx="5" fill="#b58cff"/></g>
+  <path d="M164 136 Q176 146 188 134" fill="none" stroke="#0f3550" stroke-width="4" stroke-linecap="round"/>
+  <g fill="#ff8db4" fill-opacity=".7"><ellipse cx="160" cy="128" rx="7" ry="4"/></g>
+  <!-- Notes de musique -->
+  <g fill="#0f3550"><circle cx="18" cy="70" r="6"/><circle cx="34" cy="62" r="6"/></g>
+  <path d="M23 70 V40 L39 34 V62" fill="none" stroke="#0f3550" stroke-width="4" stroke-linejoin="round"/>
+</svg>

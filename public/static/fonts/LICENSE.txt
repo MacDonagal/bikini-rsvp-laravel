@@ -1,0 +1,4 @@
+Polices sous licence SIL Open Font License 1.1 (https://openfontlicense.org) :
+- Chewy, par Sideshow (titres)
+- Fredoka, par Milena Brandão et Hafontia (texte)
+Fichiers woff2 (sous-ensemble latin) issus de Google Fonts, hébergés localement.

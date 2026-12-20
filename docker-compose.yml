@@ -1,0 +1,41 @@
+services:
+  bikini-rsvp:
+    build: .
+    container_name: bikini-rsvp-laravel
+    restart: unless-stopped
+    ports:
+      - "${PORT:-8088}:80"
+    environment:
+      APP_ENV: production
+      APP_DEBUG: "false"
+      APP_URL: "${SITE_URL:-http://localhost}"
+      APP_KEY: "${APP_KEY:-}"
+      LOG_CHANNEL: stderr
+      DB_CONNECTION: sqlite
+      DB_DATABASE: /data/rsvp.db
+      SESSION_DRIVER: file
+      SESSION_LIFETIME: 480
+      SESSION_FILES: /data/sessions
+      CACHE_STORE: file
+      QUEUE_CONNECTION: sync
+      EVENT_TITLE: "${EVENT_TITLE:-Nos 30 ans sous l'océan}"
+      EVENT_DATE: "${EVENT_DATE:-2027-07-03T16:00:00}"
+      EVENT_TIMEZONE: "${EVENT_TIMEZONE:-Europe/Brussels}"
+      EVENT_DURATION_HOURS: "${EVENT_DURATION_HOURS:-6}"
+      EVENT_LOCATION: "${EVENT_LOCATION:-Adresse à définir}"
+      EVENT_MAPS_URL: "${EVENT_MAPS_URL:-}"
+      EVENT_DRESS_CODE: "${EVENT_DRESS_CODE:-}"
+      RSVP_DEADLINE: "${RSVP_DEADLINE:-}"
+      PLATTER_PEOPLE: "${PLATTER_PEOPLE:-6}"
+      SITE_URL: "${SITE_URL:-}"
+      TELEGRAM_BOT_TOKEN: "${TELEGRAM_BOT_TOKEN:-}"
+      TELEGRAM_CHAT_ID: "${TELEGRAM_CHAT_ID:-}"
+      ADMIN_USERNAME: "${ADMIN_USERNAME:-admin}"
+      ADMIN_PASSWORD: "${ADMIN_PASSWORD:?Définir ADMIN_PASSWORD dans .env}"
+      COOKIE_SECURE: "${COOKIE_SECURE:-false}"
+    volumes:
+      - ./data:/data
+      # Images et sons personnels : visibles sans reconstruire l'image (hors dépôt git).
+      - ./public/static/branding:/var/www/html/public/static/branding:ro
+      - ./public/static/characters:/var/www/html/public/static/characters:ro
+      - ./public/static/audio:/var/www/html/public/static/audio:ro

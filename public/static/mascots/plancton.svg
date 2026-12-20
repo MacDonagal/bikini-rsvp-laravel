@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 150">
+  <!-- Mascotte originale : petit plancton farceur avec cape de méchant. -->
+  <g stroke="#0f3550" stroke-width="4" stroke-linecap="round" fill="none">
+    <path d="M50 34 C44 20 38 14 30 10"/><path d="M70 34 C76 20 82 14 90 10"/>
+  </g>
+  <g stroke="#0f3550" stroke-width="3"><circle cx="30" cy="10" r="5" fill="#ff8db4"/><circle cx="90" cy="10" r="5" fill="#ff8db4"/></g>
+  <path d="M28 70 L14 128 Q60 140 106 128 L92 70 Z" fill="#7b3fc4" stroke="#0f3550" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M60 30 C88 30 98 58 94 86 C90 112 76 124 60 124 C44 124 30 112 26 86 C22 58 32 30 60 30Z" fill="#7fd36b" stroke="#0f3550" stroke-width="4"/>
+  <g fill="#5db84d"><circle cx="40" cy="98" r="4"/><circle cx="82" cy="102" r="3.5"/><circle cx="74" cy="46" r="3"/></g>
+  <circle cx="60" cy="66" r="20" fill="#fff" stroke="#0f3550" stroke-width="4"/>
+  <circle cx="62" cy="68" r="10" fill="#ef5a4c"/>
+  <circle cx="62" cy="68" r="5" fill="#0f3550"/>
+  <circle cx="66" cy="64" r="2.5" fill="#fff"/>
+  <path d="M36 44 L84 52" stroke="#0f3550" stroke-width="6" stroke-linecap="round"/>
+  <path d="M44 100 Q60 112 76 98 L72 104 L68 99 L64 106 L60 100 L56 106 L52 100 L48 105 Z" fill="#fff" stroke="#0f3550" stroke-width="3" stroke-linejoin="round"/>
+  <g stroke="#0f3550" stroke-width="4" stroke-linecap="round"><path d="M50 124 V140"/><path d="M70 124 V140"/></g>
+</svg>

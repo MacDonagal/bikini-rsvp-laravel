@@ -1,0 +1,48 @@
+/* Shared illustrated wood texture for the nautical signs and brown panels. */
+:root {
+  --wood-texture: url("../textures/krusty-wood.webp");
+  --wood-edge: #48240f;
+  --wood-lettering: #fff5cf;
+}
+.topbar,
+.wood-sign,
+.wood-mini,
+.stage-sign,
+.krusty-board,
+.admin-filters {
+  background-color: #784019;
+  background-image: linear-gradient(rgba(39, 17, 5, .24), rgba(39, 17, 5, .38)), var(--wood-texture);
+  background-size: auto, 640px 640px;
+  background-position: center, center;
+  background-repeat: repeat;
+  color: var(--wood-lettering);
+  border-color: var(--wood-edge);
+  box-shadow:
+    inset 0 2px 0 rgba(255, 222, 158, .45),
+    inset 0 -4px 0 rgba(41, 17, 5, .32),
+    0 6px 0 rgba(49, 25, 8, .6),
+    0 10px 16px rgba(0, 35, 57, .18);
+}
+.topbar { border-radius: 12px 15px 11px 14px; }
+.wood-sign,
+.stage-sign { border-radius: 10px 13px 9px 12px; border-width: 4px; }
+.wood-mini { border-radius: 8px 11px 7px 10px; }
+.wood-sign,
+.wood-mini,
+.stage-sign,
+.krusty-board { text-shadow: 0 2px 1px #321707; }
+.stage-sign span { color: #fff5cf; font-weight: 600; }
+.krusty-board h2 { color: #ffe98f; }
+.rules span { text-shadow: none; }
+.admin-filters { box-shadow: inset 0 2px 0 rgba(255, 222, 158, .35); }
+/* Keep the Plankton surprise consistent with its original alternate theme. */
+body.chum-mode .wood-sign,
+body.chum-mode .wood-mini,
+body.chum-mode .admin-filters {
+  background-image: linear-gradient(rgba(16, 44, 46, .8), rgba(16, 44, 46, .8)), var(--wood-texture);
+}
+@media (max-width: 720px) {
+  .topbar, .wood-sign, .wood-mini, .stage-sign, .krusty-board, .admin-filters {
+    background-size: auto, 480px 480px;
+  }
+}

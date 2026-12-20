@@ -1,0 +1,14 @@
+.git
+.env
+data
+backups
+vendor
+node_modules
+storage/logs/*
+storage/framework/sessions/*
+storage/framework/views/*
+storage/framework/cache/data/*
+public/static/branding/*.png
+public/static/characters/*.png
+public/static/audio/*.mp3
+public/static/audio/sfx/*.mp3
