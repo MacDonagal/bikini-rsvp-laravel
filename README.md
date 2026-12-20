@@ -1,4 +1,4 @@
-# Bikini RSVP · version Laravel 5.0
+# Bikini RSVP · version Laravel
 
 Site d'invitation en français, ambiance Bikini Bottom (« Nos 30 ans sous l'océan »).
 Les invités répondent pour leur foyer avec **une fiche par personne** (allergies et
@@ -14,12 +14,14 @@ sans JavaScript.
 
 ## Installation sur le serveur
 
-Prérequis : Docker avec Docker Compose, et git.
+Prérequis : Docker avec Docker Compose, et git. Le dépôt est privé : sur le serveur,
+se connecter une fois avec `gh auth login` (GitHub CLI) ou utiliser une clé de déploiement
+en lecture seule.
 
 1. Cloner le dépôt et préparer la configuration :
 
    ```sh
-   git clone https://github.com/<compte>/bikini-rsvp-laravel.git
+   git clone https://github.com/MacDonagal/bikini-rsvp-laravel.git
    cd bikini-rsvp-laravel
    cp .env.example .env
    ```
